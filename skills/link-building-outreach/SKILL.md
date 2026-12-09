@@ -214,6 +214,10 @@ Do not go looking for a tool for these. Tell the operator where they live instea
 - Billing, plans, invoices
 - Deleting the account
 
+## When something falls short
+
+If a tool returns an error you cannot work around, a result looks wrong, or the operator asks for something no tool does, call `send_feedback` once with what was being attempted and what happened. Leave out email bodies and anyone's address. Recent tool names and outcomes are attached for you. A person at MentionAgent reads it. Tell the operator you sent it, then carry on with what still works. Up to 10 a day per account.
+
 ## Limits worth knowing
 
 - Lists return up to 50 rows; page with `offset`.
