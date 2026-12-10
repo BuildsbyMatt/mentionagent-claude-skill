@@ -208,7 +208,6 @@ mcp_config.json                     the MentionAgent MCP server for Antigravity,
 .cursor-plugin/plugin.json          Cursor plugin manifest, MCP server in .cursor-plugin/mcp.json
 .grok-plugin/                       Grok Build plugin and marketplace manifests
 gemini-extension.json               Gemini CLI extension manifest
-assets/logo.png                     plugin logo
 skills/link-building-outreach/      the skill (SKILL.md)
 ```
 
