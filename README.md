@@ -200,8 +200,8 @@ Full tool reference and limits: https://mentionagent.ai/mcp/
 ## Files
 
 ```
-.claude-plugin/plugin.json          Claude Code plugin manifest
-.mcp.json                           the MentionAgent MCP server for Claude Code, OAuth sign-in
+.claude-plugin/marketplace.json     Claude Code marketplace, points at claude/
+claude/                             the Claude Code plugin: manifest, MCP server (OAuth sign-in) and a copy of the skill
 plugin.json                         Agent Plugins v1 manifest (Hermes Agent, server config in the catalog's pinned commit)
 .antigravity-plugin/plugin.json     Antigravity plugin manifest
 mcp_config.json                     the MentionAgent MCP server for Antigravity, OAuth sign-in

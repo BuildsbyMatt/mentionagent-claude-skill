@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "mentionagent",
-      "source": "./",
+      "source": "./claude",
       "description": "Review MentionAgent outreach drafts, send the batch, answer publisher replies and close placements from Claude Code.",
       "version": "1.2.0",
       "category": "seo"
