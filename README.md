@@ -108,23 +108,16 @@ To use an API key instead of OAuth, drop `--auth oauth` and pass `--header "Auth
 
 You need Hermes Agent 0.21.6 or newer, and Node.js 20.18.1 or newer with `npx` on your `PATH`.
 
-From the Hermes plugin catalog:
+Install it from the Hermes plugin catalog:
 
 ```bash
 hermes plugins install mentionagent
 hermes plugins enable mentionagent
 ```
 
-Or straight from GitHub:
-
-```bash
-hermes plugins install BuildsbyMatt/mentionagent-claude-skill --no-enable
-hermes plugins enable mentionagent
-```
-
 Start a new session. The first time the server starts, your browser opens the MentionAgent consent page. Sign in with the account you use on [mentionagent.ai](https://mentionagent.ai) and click Allow. The token is kept and refreshed, so you sign in once. If the tools don't show up after you sign in, run `/reload-mcp`. The connection is listed and revoked in the dashboard under Settings, Agent access.
 
-The Hermes package is `plugin.json`, `mcp.json` and the skill in `skills/link-building-outreach/`. It ships no code of its own. Before you install, know that:
+The catalog installs a pinned commit of this repo: `plugin.json`, `mcp.json` and the skill in `skills/link-building-outreach/`. The current branch no longer carries `mcp.json`, so install from the catalog, not straight from GitHub. The package ships no code of its own. Before you install, know that:
 
 - `mcp.json` runs the pinned `mcp-remote@0.1.49` through `npx`, which downloads it from npm on first use. It opens a local callback port for the sign-in and stores the OAuth tokens in `~/.mcp-auth`.
 - Every tool call goes to `mentionagent.ai/mcp` and acts on your MentionAgent account. The server decides the tool set at runtime, so the pinned commit doesn't cover it.
@@ -139,10 +132,10 @@ mcp_servers:
   mentionagent:
     url: "https://mentionagent.ai/mcp"
     headers:
-      Authorization: "Bearer ${MENTIONAGENT_API_KEY}"
+      Authorization: "Bearer ma_live_..."
 ```
 
-Put `MENTIONAGENT_API_KEY=ma_live_...` in `~/.hermes/.env`. The key works like a password for your MentionAgent account, so don't paste it into a chat.
+Replace `ma_live_...` with your key. The key works like a password for your MentionAgent account, so don't paste it into a chat.
 
 ## Install in Antigravity CLI
 
@@ -209,8 +202,7 @@ Full tool reference and limits: https://mentionagent.ai/mcp/
 ```
 .claude-plugin/plugin.json          Claude Code plugin manifest
 .mcp.json                           the MentionAgent MCP server for Claude Code, OAuth sign-in
-plugin.json                         Agent Plugins v1 manifest (Hermes Agent)
-mcp.json                            the MentionAgent MCP server for Hermes, OAuth through mcp-remote
+plugin.json                         Agent Plugins v1 manifest (Hermes Agent, server config in the catalog's pinned commit)
 .antigravity-plugin/plugin.json     Antigravity plugin manifest
 mcp_config.json                     the MentionAgent MCP server for Antigravity, OAuth sign-in
 .cursor-plugin/plugin.json          Cursor plugin manifest, MCP server in .cursor-plugin/mcp.json
