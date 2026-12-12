@@ -3,7 +3,7 @@
   "name": "mentionagent",
   "displayName": "MentionAgent",
   "description": "Link building outreach from your agent: review MentionAgent's outreach drafts, send the batch, answer publisher replies and close placements without opening the dashboard.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "logo": ".claude-plugin/icon.png",
   "author": {
     "name": "MentionAgent",

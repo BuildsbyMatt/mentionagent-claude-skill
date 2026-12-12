@@ -11,6 +11,10 @@ MentionAgent finds sites worth a link, drafts the outreach, warms the sending in
 
 Every tool comes from the MentionAgent MCP server at `https://mentionagent.ai/mcp`. If the `mentionagent` server is not connected, follow "Connecting" below before anything else.
 
+## Opt-outs
+
+Every email goes one-to-one from the operator's own MentionAgent mailbox, so the recipient can simply reply. A recipient who says no or asks not to be contacted gets no follow-ups, and the campaign never emails that site again. Anyone can also ask support@mentionagent.ai to block their address for every MentionAgent customer, and every send is checked against that list. When a reply asks to stop, never answer it with another pitch: archive the thread with `archive_thread` and add the domain with `block_domains` so no later campaign reaches it.
+
 ## The rules that never bend
 
 1. **Two tools send email: `approve_batch` and `send_reply`. Nothing else does.** Never call either until the operator has seen the exact text that will go out and has said yes in this conversation. "Send the good ones" is not consent for a specific draft; list them, then send the ones they name. `set_run_settings` with `autoSend: true` is the one switch that lets future batches go out with no review at all: only on an explicit request from the operator, never as a convenience.

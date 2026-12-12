@@ -1,7 +1,7 @@
 {
   "name": "mentionagent",
   "displayName": "MentionAgent",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Link building outreach from Cursor: review the outreach drafts MentionAgent wrote, send the batch you approved, answer publisher replies and close placements without opening the dashboard.",
   "author": {
     "name": "MentionAgent",
